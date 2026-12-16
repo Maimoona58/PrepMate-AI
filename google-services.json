@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "569026562690",
+    "project_id": "prepmate-ai-1cbc9",
+    "storage_bucket": "prepmate-ai-1cbc9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:569026562690:android:102c056d6d69281e5e029b",
+        "android_client_info": {
+          "package_name": "com.example.prepmateai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "569026562690-5orts52kkhe29bk6heak7api3dv3lh5q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYW8knHNf1BCzAcYJobyyFD0PzV77BbaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "569026562690-5orts52kkhe29bk6heak7api3dv3lh5q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
