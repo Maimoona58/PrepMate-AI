@@ -1,0 +1,206 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAE3F7"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/btnBack"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:text="‹"
+                android:textSize="32sp"
+                android:textColor="#6C4AB6"
+                android:gravity="center"
+                android:background="@drawable/bg_white_card"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="13dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="YOUR STUDY SPACE"
+                    android:textSize="11sp"
+                    android:textColor="#51456D"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="My Notes"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:textColor="#211936"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Description -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Organize your learning and keep all your important study notes in one place."
+            android:textSize="14sp"
+            android:textColor="#51456D"
+            android:layout_marginTop="18dp"/>
+
+        <!-- Create Note Banner -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_purple_card">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✍️ CREATE YOUR NOTES"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your Ideas, Your Knowledge!"
+                android:textColor="#FFFFFF"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Create, save and manage your study notes easily."
+                android:textColor="#F1ECFF"
+                android:textSize="14sp"
+                android:layout_marginTop="7dp"/>
+
+            <TextView
+                android:id="@+id/btnCreateNote"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+  Create New Note"
+                android:textColor="#39245F"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:paddingHorizontal="17dp"
+                android:paddingVertical="12dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_white_button"/>
+        </LinearLayout>
+
+        <!-- Search -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Search Your Notes"
+            android:textColor="#211936"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"/>
+
+        <EditText
+            android:id="@+id/etSearchNotes"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Search by title or subject..."
+            android:textColor="#211936"
+            android:textColorHint="#77718A"
+            android:singleLine="true"
+            android:textSize="15sp"
+            android:padding="14dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_white_card"/>
+
+        <!-- Notes heading -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recent Notes"
+            android:textColor="#211936"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Empty Notes -->
+
+        <LinearLayout
+            android:id="@+id/emptyNotes"
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_white_card"
+            android:padding="20dp"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📚"
+                android:textSize="38sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No Notes Yet"
+                android:textColor="#211936"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Create your first study note to get started."
+                android:textColor="#51456D"
+                android:textSize="13sp"
+                android:gravity="center"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+
+        <!-- Saved Notes List Container -->
+
+        <LinearLayout
+            android:id="@+id/notesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"/>
+
+        <!-- Bottom spacing -->
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

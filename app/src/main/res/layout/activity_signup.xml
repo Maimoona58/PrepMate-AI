@@ -1,0 +1,104 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F6FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📚 PrepMate AI"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#4936B5"
+            android:layout_marginTop="35dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Your Account"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#352580"
+            android:layout_marginTop="40dp"/>
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Full Name"
+            android:textColor="#222222"
+            android:textColorHint="#777777"
+            android:textSize="16sp"
+            android:layout_marginTop="30dp"
+            android:padding="14dp"
+            android:background="#FFFFFF"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Email Address"
+            android:inputType="textEmailAddress"
+            android:textColor="#222222"
+            android:textColorHint="#777777"
+            android:textSize="16sp"
+            android:layout_marginTop="15dp"
+            android:padding="14dp"
+            android:background="#FFFFFF"/>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:textColor="#222222"
+            android:textColorHint="#777777"
+            android:textSize="16sp"
+            android:layout_marginTop="15dp"
+            android:padding="14dp"
+            android:background="#FFFFFF"/>
+
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:textColor="#222222"
+            android:textColorHint="#777777"
+            android:textSize="16sp"
+            android:layout_marginTop="15dp"
+            android:padding="14dp"
+            android:background="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnCreateAccount"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Create Account"
+            android:textAllCaps="false"
+            android:layout_marginTop="25dp"
+            android:backgroundTint="#6750D5"/>
+
+        <TextView
+            android:id="@+id/tvLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Login"
+            android:textColor="#4936B5"
+            android:layout_marginTop="20dp"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

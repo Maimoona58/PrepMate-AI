@@ -1,0 +1,123 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAE3F7"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CREATE NEW NOTE"
+            android:textColor="#51456D"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Write Your Notes"
+            android:textColor="#211936"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:layout_marginTop="7dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save your important ideas and study material in one place."
+            android:textColor="#51456D"
+            android:textSize="14sp"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Note Title"
+            android:textColor="#211936"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+
+        <EditText
+            android:id="@+id/etNoteTitle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your note title"
+            android:textColor="#211936"
+            android:textColorHint="#77718A"
+            android:singleLine="true"
+            android:textSize="15sp"
+            android:padding="14dp"
+            android:layout_marginTop="9dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_white_card"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Subject"
+            android:textColor="#211936"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+
+        <Spinner
+            android:id="@+id/spinnerSubject"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:paddingHorizontal="12dp"
+            android:layout_marginTop="9dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_white_card"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Note Content"
+            android:textColor="#211936"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+
+        <EditText
+            android:id="@+id/etNoteContent"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:hint="Start writing your study notes here..."
+            android:textColor="#211936"
+            android:textColorHint="#77718A"
+            android:gravity="top|start"
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="15dp"
+            android:textSize="15sp"
+            android:layout_marginTop="9dp"
+            android:layout_marginBottom="25dp"
+            android:background="@drawable/bg_white_card"/>
+
+        <Button
+            android:id="@+id/btnSaveNote"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Save Note"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:backgroundTint="#6C4AB6"/>
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Cancel"
+            android:textColor="#39245F"
+            android:textSize="14sp"
+            android:backgroundTint="#D8C9EF"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+</ScrollView>
